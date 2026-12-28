@@ -1,1 +1,1 @@
-LocusMimic is an Android 11+ testing tool with location and route simulation, real-route following and collection, cellular simulation, automatic start/stop, and per-app compatibility profiles. Availability depends on runtime mode, authorization, and required permissions.
+Simulate locations on Android, set different positions per app, plan routes, generate running tracks and replay trips with recorded cell towers. Basic location and route simulation is free and works without root.
